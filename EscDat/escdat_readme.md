@@ -2,6 +2,13 @@
 
 ## EscDat-Trans
 
+## Important: correction for v1.0.0 and v1.0.1
+
+The Python extraction scripts installed with these releases read every cell's spectrum one MSI pixel
+away from the cell and label features 0.01 m/z too high. Corrected scripts and instructions for fixing
+an existing installation are in [`Python Scripts/README.md`](./Python%20Scripts/README.md).
+Results from step 5 produced with the original scripts should be regenerated.
+
 ### Walk through/work flow
 
 **"Software GUI buttons"**

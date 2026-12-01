@@ -22,6 +22,7 @@ The processor was written to make a Xenium run easier to reuse in downstream ove
 
 - [`Python Scripts/xenium_processor.py`](./Python%20Scripts/xenium_processor.py): main processing script
 - [`Python Scripts/xenium_processor_readme.md`](./Python%20Scripts/xenium_processor_readme.md): script-specific usage guide
+- [`EscDat/Python Scripts/`](./EscDat/Python%20Scripts/README.md): corrected EscDat-Trans extraction scripts (fix for installer v1.0.0/v1.0.1)
 - [`tools/create_debug_dataset.py`](./tools/create_debug_dataset.py): synthetic debug dataset generator
 - [`tools/validate_combined_output.py`](./tools/validate_combined_output.py): lightweight output validator
 - [`VSCODE_DEBUG.md`](./VSCODE_DEBUG.md): VS Code debugging workflow
